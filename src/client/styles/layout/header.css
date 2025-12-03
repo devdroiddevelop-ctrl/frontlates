@@ -1,0 +1,43 @@
+.l-header {
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.95) 0%, rgba(15, 23, 42, 0.85) 100%);
+  backdrop-filter: blur(var(--blur-lg));
+  display: flex;
+  justify-content: center;
+  padding: 20px 24px 16px;
+  border-bottom: 1px solid rgba(251, 191, 36, 0.25);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+
+  @media (min-width: 800px) {
+    padding: 24px 24px 20px;
+  }
+}
+
+.l-header__content {
+  display: flex;
+  flex: 1;
+  max-width: 600px;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.l-header__logo {
+  max-width: 420px;
+  fill: url(#logo-gradient);
+  filter: drop-shadow(0 0 12px rgba(251, 191, 36, 0.6))
+    drop-shadow(0 0 24px rgba(251, 191, 36, 0.3));
+  transition: var(--transition);
+}
+
+.l-header__logo:hover {
+  filter: drop-shadow(0 0 16px rgba(251, 191, 36, 0.7))
+    drop-shadow(0 0 32px rgba(251, 191, 36, 0.4));
+}
+
+.l-header__highlightText {
+  color: rgba(251, 191, 36, 0.85);
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+  text-shadow: 0 0 12px rgba(251, 191, 36, 0.4);
+}
